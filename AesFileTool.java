@@ -1,7 +1,6 @@
 import javax.crypto.Cipher;
 import javax.crypto.CipherInputStream;
 import javax.crypto.CipherOutputStream;
-import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
 import javax.crypto.spec.IvParameterSpec;
 import java.io.FileInputStream;
@@ -11,7 +10,6 @@ import java.security.SecureRandom;
 public class AesFileTool {
 
     private static final String TRANSFORMATION = "AES/CBC/PKCS5Padding";
-    private static final int KEY_SIZE_BITS = 128;
 
     public static void main(String[] args) throws Exception {
         if (args.length != 3) {
